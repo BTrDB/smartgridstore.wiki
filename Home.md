@@ -20,7 +20,7 @@ Next we will set up the quickstart environment so that the commands know how to 
 
 This stage will ensure that your servers are up-to-date, have Docker installed, have a healthy Etcd cluster, and running Fleet.
 
-### [[Step 4: Probing and generating an installation plan|Create installation plan]]
+### [[Step 4: Creating and executing an installation plan|Create and execute an installation plan]]
 
 Here, the quickstart kit will scan your servers for you, and suggest an installation plan. You then need to modify that plan
 and approve it. Here is where you can choose which services run on which servers.
