@@ -105,4 +105,4 @@ If you do not see all your machines listed, double check your security group set
 
 ## What's next
 
-Now that your cluster is ready to run services, you need to [[create an installation plan|Create installation plan]]
+Now that your cluster is ready to run services, you need to [[create and execute an installation plan|Create and execute an installation plan]]
