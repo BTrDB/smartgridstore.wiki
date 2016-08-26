@@ -111,7 +111,7 @@ receiver-node0.service		7acf664b.../172.30.2.116	active	running
 
 You can also see that your plotter is up and running, with a valid SSL certificate:
 
-3-1
+[[https://github.com/immesys/smartgridstore/blob/master/guide/4-1.png]]
 
 At this time, there are no accounts, and all data is public. This will be fixed in the next step.
 
