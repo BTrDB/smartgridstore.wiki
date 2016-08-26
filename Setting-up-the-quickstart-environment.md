@@ -21,7 +21,7 @@ In the tools' root directory, there is a file named cluster-info.sh that defines
 Before you can run proceed, you need to edit this file and source it. It is fairly well commented. After modifying it to describe the servers
 we created in Stage 1, our file looked like below:
 
-2-1
+[[https://github.com/immesys/smartgridstore/blob/master/guide/2-1.png]]
 
 After creating this file, and before running any commands, you need to source it so that the environment variables are defined.
 
