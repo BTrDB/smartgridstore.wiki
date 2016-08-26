@@ -117,5 +117,5 @@ At this time, there are no accounts, and all data is public. This will be fixed 
 
 ## What's next
 
-In the next step you will see how to [[administrate this newly setup cluster|Managing the stack]], adding uPMUs, creating users and 
+In the next step you will see how to [[manage this newly setup cluster|Managing the stack]], adding uPMUs, creating users and 
 verifying cluster health.
