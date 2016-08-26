@@ -25,6 +25,6 @@ This stage will ensure that your servers are up-to-date, have Docker installed, 
 Here, the quickstart kit will scan your servers for you, and suggest an installation plan. You then need to modify that plan
 and approve it. Here is where you can choose which services run on which servers.
 
-### [[Step 5: Executing the installation plan|Execute the installation plan]]
+### [[Step 5: Managing the stack|Managing the stack]]
 
-Once your installation plan is approved, simply execute it, grab a coffee and come back to a fully set up BTrDB / SGS
+Once installation is complete, accounts can be created on the plotter (the default is all data public) and synchrophasors can be configured to load.
