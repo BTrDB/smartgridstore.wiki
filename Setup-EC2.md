@@ -15,7 +15,7 @@ On the Amazon AWS EC2 control panel, select "Instances" and click "Launch Instan
 screen of available operating systems, so we need to search for it. Select "Community AMIs" on the left menu, and select
 the Operating System -> Ubuntu, Architecture -> 64 bit, and Root device type -> EBS filters, as shown below:
 
-1.1
+[[https://github.com/immesys/smartgridstore/blob/master/guide/1-1.png]]
 
 Then type "16.04 hvm" in to the search bar. As you can see, there will still be a few results left, and they have
 different dates (they end in a date code). Try pick a newer image, although this is not too important as the
@@ -26,7 +26,7 @@ quickstart installer will ensure your image is up to date in step 3.
 Next, you will select the instance type to run. A full overview of different EC2 instance types is outside the scope of this guide, but we recommend picking
 and instance with at least 16 GB of RAM. For technical support and advice in provisioning, please email the BTrDB mailing list (btrdb@googlegroup.com).
 
-1-2
+https://github.com/immesys/smartgridstore/blob/master/guide/1-2.png
 
 ## Configure instance details
 
@@ -39,7 +39,7 @@ Please ensure that "Auto-assign Public IP" is set to Enable. Depending on your V
 individually rather than all three at once, as the storage requirements for the nodes will differ slightly. This is not particularly relevant for a development
 or testing cluster.
 
-1-3
+[[https://github.com/immesys/smartgridstore/blob/master/guide/1-3.png]]
 
 ## Configure storage
 
@@ -51,7 +51,7 @@ data, you can simply use 100 GB for the root partition of all nodes.
 Then, for Ceph, create a few drives that will be used as OSDs. Ceph will work better with at least two drives per node, so rather create multiple smaller drives
 than one big drive per node. The size of these drives will depend on how much data you intend on storing in BTrDB.
 
-1-4
+[[https://github.com/immesys/smartgridstore/blob/master/guide/1-4.png]]
 
 ## Tagging and security
 
@@ -59,7 +59,7 @@ Feel free to tag your nodes with a descriptive name, the software does not rely 
 
 Then you need to configure your security group, as shown below
 
-1-5
+[[https://github.com/immesys/smartgridstore/blob/master/guide/1-5.png]]
 
 The most important rule is the one that allows all traffic
 in the your VPC subnet's IP block. In the above image it is 10.0.0.0/8, but it could be one of many different private IP blocks such as 172.x or 192.168.x.
@@ -74,11 +74,11 @@ at runtime later.
 Review the summary screen and click "Launch". You will then need to create and download a public key. The installer will require this key in the next
 step.
 
-1-6
+[[https://github.com/immesys/smartgridstore/blob/master/guide/1-6.png]]
 
 While your servers are launching, click through each instance and note its Private IP and Public IP as indicated below
 
-1-7
+[[https://github.com/immesys/smartgridstore/blob/master/guide/1-7.png]]
 
 You will need all of these IPs in Stage 2. Also pick one of the three servers to be your "master" and make a note of which IPs belong to it.
 
@@ -89,7 +89,7 @@ If you are not going to set up the plotter, you can skip this step.
 Select Services -> Route 53. Select a hosted zone (refer to AWS documentation if you have not set one up) and click "Create Record Set" to create a
 DNS entry for your master server. In the picture below, we have bound "plotter.410soda.rocks" to the external IP of the master node.
 
-1-8
+[[https://github.com/immesys/smartgridstore/blob/master/guide/1-8.png]]
 
 ## What's next
 
