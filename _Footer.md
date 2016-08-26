@@ -1,0 +1,1 @@
+![BTrDB Logo](http://btrdb.io/img/BTrDBLogo.png)
