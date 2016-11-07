@@ -71,7 +71,6 @@ sudo: unable to resolve host ip-172-30-2-118
 ## Executing the installation plan
 
 Now, you can run
-
 ```
 $ bin/qs-execute-config.sh
 ```
