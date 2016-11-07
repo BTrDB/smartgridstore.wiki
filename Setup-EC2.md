@@ -26,7 +26,7 @@ quickstart installer will ensure your image is up to date in step 3.
 Next, you will select the instance type to run. A full overview of different EC2 instance types is outside the scope of this guide, but we recommend picking
 and instance with at least 16 GB of RAM. For technical support and advice in provisioning, please email the BTrDB mailing list (btrdb@googlegroup.com).
 
-https://github.com/immesys/smartgridstore/blob/master/guide/1-2.png
+[[https://github.com/immesys/smartgridstore/blob/master/guide/1-2.png]]
 
 ## Configure instance details
 
@@ -38,6 +38,8 @@ Please ensure that "Auto-assign Public IP" is set to Enable. Depending on your V
 **NOTE**: If you are following this guide to set up a production cluster that will receive significant data from PMUs, you may wish to create each instance
 individually rather than all three at once, as the storage requirements for the nodes will differ slightly. This is not particularly relevant for a development
 or testing cluster.
+
+On this page, you may want to take a note of your VPC subnet so that you can create the appropriate firewall rule for it later.
 
 [[https://github.com/immesys/smartgridstore/blob/master/guide/1-3.png]]
 
