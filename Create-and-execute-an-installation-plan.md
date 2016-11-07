@@ -10,6 +10,14 @@ $ bin/qs-fleetctl.sh list-machines
 
 You should see all of your machines listed.
 
+## Download the Docker images
+Run
+```
+$ bin/qs-update-images.sh
+```
+This downloads the docker images on the remote machines, and may take a while to complete.
+
+
 ## Generating a new plan
 
 To generate a new plan, run
