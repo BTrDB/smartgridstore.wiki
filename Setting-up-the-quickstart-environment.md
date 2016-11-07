@@ -9,7 +9,7 @@ We assume you have completed Stage 1, or are running this installer on your own 
 To get the environment, run
 
 ```
-$ curl smartgrid.store/3.4 | tar xz
+$ curl smartgrid.store/3.4.3 | tar xz
 ```
 
 This will create a directory named "smartgridstore". The rest of the guide assumes that you are in the root of this directory, and
