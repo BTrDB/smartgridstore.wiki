@@ -53,8 +53,6 @@ should see:
 some nodes were rebooted after updates. Wait a bit then rerun this script
 ```
 
-Note: Messages of the form "sudo: unable to resolve host" are to be expected and are not a cause for concern.
-
 ## Installing cluster tools
 
 Following those instructions, we can now rerun the script. If it has only just completed, you may want to wait a bit for the servers to
@@ -84,6 +82,8 @@ This process also does not require your interaction, so feel free to check reddi
 ```
 server preparation complete
 ```
+
+Note: Messages of the form "sudo: unable to resolve host" are to be expected and are not a cause for concern.
 
 ## Verifying
 
