@@ -45,7 +45,7 @@ sudo: unable to resolve host ip-172-30-2-118
  ```
 
  You may have seen multiple of the "sudo: unable..." warnings printed during this and previous steps.
- This is a harmless bug in how Amazon configures EC2 hostnames. It will not cause any problems.
+ This is a harmless bug in how Amazon configures EC2 hostnames. It will not cause any problems. Warnings that say "find: ‘/dev/disk/by-id’: No such file or directory" are also harmless.
 
  You should now find a new file in the tools' root directory named "qs-config.sh". This is your
  installation plan. You should edit this file, taking care to note a few things:
