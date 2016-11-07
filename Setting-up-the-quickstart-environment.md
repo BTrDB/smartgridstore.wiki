@@ -6,7 +6,7 @@ We assume you have completed Stage 1, or are running this installer on your own 
 
 ## Get the tools
 
-To get the environment, run
+To get the environment, run the following command on your local computer.
 
 ```
 $ curl smartgrid.store/3.4.3 | tar xz
