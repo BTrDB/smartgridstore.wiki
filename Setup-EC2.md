@@ -71,6 +71,8 @@ BTrDB uses ports 4410 and 9000 to provide its API. The plotter uses HTTP (80) an
 that receives data from the synchrophasors uses port 1883. SSH (22) is required for managing the cluster. Note that the security group can be updated
 at runtime later.
 
+In a production setup, you may want to limit access to port 4410 and 9000 to known IP addresses, rather than allowing all IP addresses to access them.
+
 ## Launching
 
 Review the summary screen and click "Launch". You will then need to create and download a public key. The installer will require this key in the next
