@@ -51,7 +51,8 @@ sudo: unable to resolve host ip-172-30-2-118
  installation plan. You should edit this file, taking care to note a few things:
 
   - At present, all hard drives are suggested for OSD formatting. Your OS `/` partition is
-    going to be one of those. You will want to comment out or delete those lines.
+    going to be one of those. You will want to comment out or delete those lines. If you set
+    up the servers using EC2, these drives will be called /dev/xvda.
   - The drive model numbers, serial numbers and size are noted, if possible. On EC2 there
     are no model and serial numbers. This can help you distinguish between drives.
   - If you are installing on custom servers instead of EC2, and you are setting up a production
