@@ -17,7 +17,7 @@ In the workbench, you will find the following scripts:
 ## Interacting with uPMUs
 upmu-adm can be used to generate and a configuration file (upmuconfig.ini), which describes a desired configuration (i.e., state) of all uPMUs known to the system. Creating this configuration file does not actually interact with the uPMUs; it simply produces a description of the desired state.
 
-The manager2lite.py script, when run, reads the configuration file (upmuconfig.ini), and interacts with uPMUs and the metadata database (i.e. the local Mongo DB) to achieve the desired state. This may involve adding uPMUs to the system, removing uPMUs from the system, and modifying the metadata of existing uPMUs.
+The manager2lite.py script, when run, reads the configuration file (upmuconfig.ini), and interacts with the metadata database (i.e. the local Mongo DB) to achieve the desired state. This may involve adding uPMUs to the system, removing uPMUs from the system, and modifying the metadata of existing uPMUs.
 
 We now explain how to use upmu-adm to read and modify the configuration file. You must run ./manager2lite.py in order to actually change the state of the system.
 
@@ -33,7 +33,9 @@ These are the important commands:
 ### Using manager2lite.ipy
 After modifying the configuration file using upmu-adm, execute ./manager2lite.ipy to effect the changes.
 
-If you added or removed uPMUs from the system, it is recommended to restart the "receiver" service for improved log output. If you added or removed uPMUs from the system, it is required to restart the "sync2q" service.
+Each it is run, manager2lite.ipy makes a copy of the configuration file and stores it in /etc/sync/backupconfig.ini. When it is run, it looks at the diff between upmuconfig.ini and /etc/sync/backupconfig.ini, and operates based on that. If passed the --update-all command line flag, it performs a hard update based on upmuconfig.ini, which is useful if the Mongo state was changed by something other than manager2lite.ipy, causing /etc/sync/backupconfig.ini to fall out of date.
+
+If you added or removed uPMUs from the system, it is recommended to also restart the "receiver" service for improved log output. If you added or removed uPMUs from the system, it is required to restart the "sync2q" service.
 
 
 ## User Accounts for Mr. Plotter
@@ -56,7 +58,18 @@ All users who have access to the "public" tag can view data for streams whose pa
 Note: The tag named "public" is special. If a visitor to the plotter is not logged in, they will be able to see streams corresponding to the tag "public". Likewise, "public" streams are automatically accessible to all users, even if they have not explicitly been granted access to the "public" tag.
 
 ### Manging Users and Granting Permissions
-The script "accounts" in the directory /wb is a tool for managing accounts for Mr. Plotter. Here are some of the useful commands:
+The script "accounts" in the directory /wb is a tool for managing accounts for Mr. Plotter. Here are the commands:
 
-1.
+1. adduser - Creates a new user for the plotter. You must specify the username and initial password, and you can optionally specify the tags that the user has access to.
+2. addtags - Allows you to grant a user access to additional tags.
+3. rmtags - Allows you to revoke access to tags from a use.
+4. lstags - Lists the tags to which a specified user has access.
+5. lsusers - Lists the users for the plotter.
+6. ls - Lists the users and the tags to which they have access.
+7. rmuser - Removes a user for the plotter.
+8. setpassword - Changes a user's password.
+9. exit - Cleanly exits the interpreter.
+10. close - Cleanly exits the interpreter.
+11. help - Prints the list of available commands.
+9. close - Same as exit
 
