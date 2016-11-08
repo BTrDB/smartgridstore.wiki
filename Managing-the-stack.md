@@ -34,3 +34,29 @@ These are the important commands:
 After modifying the configuration file using upmu-adm, execute ./manager2lite.ipy to effect the changes.
 
 If you added or removed uPMUs from the system, it is recommended to restart the "receiver" service for improved log output. If you added or removed uPMUs from the system, it is required to restart the "sync2q" service.
+
+
+## User Accounts for Mr. Plotter
+Mr. Plotter supports permission-based access to data.
+
+The system used to grant access is as followed. Users are granted access to a set of tag. Each tag represents a set of streams. The reason we use tags, as opposed to assigning users access directly to streams, is that tags allow groups of streams to be treated as a single unit when managing permissions. This is usually more convenient than assigning permissions to streams directly.
+
+### Defining Tags
+The set of streams represented by each tag is in /etc/mrplotter/tagconfig.json.
+
+In /etc/mrplotter/tagconfig.json is a JSON document that represents the set of streams that each tag represents. Each key of the JSON file is a tag. The value corresponding to a tag is a list containing the prefixes of the paths of streams represented by that tag. For example, consider the mapping:
+```
+{
+    "public": ["/upmu/soda_a/", "/upmu/soda_b", "/upmu/culler", "/upmu/psl_alameda"],
+    "all": ["/"]
+}
+```
+All users who have access to the "public" tag can view data for streams whose paths begin with "/upmu/soda_a/", "/upmu/soda_b", "/upmu/culler", and "/upmu/psl_alameda". Users who have access to the "all" tag can view data for streams whose paths begin "/". All streams have paths beginning with "/", so any users who have permissions for the "all" tag can see data for all streams.
+
+Note: The tag named "public" is special. If a visitor to the plotter is not logged in, they will be able to see streams corresponding to the tag "public". Likewise, "public" streams are automatically accessible to all users, even if they have not explicitly been granted access to the "public" tag.
+
+### Manging Users and Granting Permissions
+The script "accounts" in the directory /wb is a tool for managing accounts for Mr. Plotter. Here are some of the useful commands:
+
+1.
+
