@@ -21,7 +21,7 @@ The manager2lite.py script, when run, reads the configuration file (upmuconfig.i
 
 We now explain how to use upmu-adm to read and modify the configuration file. You must run ./manager2lite.py in order to actually change the state of the system.
 
-# Using upmu-adm
+### Using upmu-adm
 These are the important commands:
 
 1. add - A command such as "add 192.168.1.24 P3112233 alameda_server" adds to the configuration file a new uPMU with the IP address 192.168.1.24, with the serial number P3112233, and with the human-readable alias "alameda_server"
@@ -30,7 +30,7 @@ These are the important commands:
 4. save - Writes the changes in the current session to upmuconfig.ini. If you don't execute this command, the configuration file won't actually be modified.
 5. importdat - Performs batch import of data from .dat files in the specified directory.
 
-# Using manager2lite.ipy
+### Using manager2lite.ipy
 After modifying the configuration file using upmu-adm, execute ./manager2lite.ipy to effect the changes.
 
 If you added or removed uPMUs from the system, it is recommended to restart the "receiver" service for improved log output. If you added or removed uPMUs from the system, it is required to restart the "sync2q" service.
