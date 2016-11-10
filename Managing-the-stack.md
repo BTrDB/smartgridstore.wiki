@@ -60,7 +60,7 @@ The system used to grant access is as follows: Users are granted access to a set
 ### Defining Tags
 The set of streams represented by each tag is in `/etc/mrplotter/tagconfig.json` within the workbench (which maps to `/srv/mrplotter` on the physical server).
 
-`/etc/mrplotter/tagconfig.json` is a JSON document that represents the set of streams that each tag represents. Each key of the JSON file is a tag. The value corresponding to a tag is a list containing regular expressions for the paths of streams represented by that tag. For example, consider the mapping:
+`/etc/mrplotter/tagconfig.json` is a JSON document that represents the set of streams that each tag represents. Each key of the JSON file is a tag. The value corresponding to a tag is a list containing prefixes for the paths of streams represented by that tag. For example, consider the mapping:
 
 ```
 {
